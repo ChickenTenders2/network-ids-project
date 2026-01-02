@@ -1,0 +1,122 @@
+[
+  {
+    "id": 10,
+    "timestamp": "2025-12-28T11:33:49.672504",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "142.250.117.138",
+    "dest_ip": "10.130.148.5",
+    "source_port": 443,
+    "dest_port": 55196,
+    "protocol": "TCP",
+    "description": "Port scan detected: 10 ports scanned from 142.250.117.138"
+  },
+  {
+    "id": 9,
+    "timestamp": "2025-12-28T11:33:49.446655",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "20.26.156.215",
+    "dest_ip": "10.130.148.5",
+    "source_port": 443,
+    "dest_port": 55195,
+    "protocol": "TCP",
+    "description": "Port scan detected: 10 ports scanned from 20.26.156.215"
+  },
+  {
+    "id": 8,
+    "timestamp": "2025-12-28T11:33:37.400093",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "8.8.8.8",
+    "dest_ip": "10.130.148.5",
+    "source_port": 53,
+    "dest_port": 55228,
+    "protocol": "UDP",
+    "description": "Port scan detected: 10 ports scanned from 8.8.8.8"
+  },
+  {
+    "id": 7,
+    "timestamp": "2025-12-28T11:33:37.180157",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "8.8.8.8",
+    "dest_ip": "10.130.148.5",
+    "source_port": 53,
+    "dest_port": 50500,
+    "protocol": "UDP",
+    "description": "Port scan detected: 10 ports scanned from 8.8.8.8"
+  },
+  {
+    "id": 6,
+    "timestamp": "2025-12-28T11:33:36.888743",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "8.8.8.8",
+    "dest_ip": "10.130.148.5",
+    "source_port": 53,
+    "dest_port": 61329,
+    "protocol": "UDP",
+    "description": "Port scan detected: 10 ports scanned from 8.8.8.8"
+  },
+  {
+    "id": 5,
+    "timestamp": "2025-12-28T11:33:36.716991",
+    "type": "Suspicious DNS Activity",
+    "severity": "High",
+    "source_ip": "10.130.148.5",
+    "dest_ip": "8.8.8.8",
+    "source_port": 57089,
+    "dest_port": 53,
+    "protocol": "UDP",
+    "description": "Excessive DNS queries: 51 queries/min (possible DNS tunneling)"
+  },
+  {
+    "id": 4,
+    "timestamp": "2025-12-28T11:33:36.664447",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "8.8.8.8",
+    "dest_ip": "10.130.148.5",
+    "source_port": 53,
+    "dest_port": 56844,
+    "protocol": "UDP",
+    "description": "Port scan detected: 10 ports scanned from 8.8.8.8"
+  },
+  {
+    "id": 3,
+    "timestamp": "2025-12-28T11:33:36.349790",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "8.8.8.8",
+    "dest_ip": "10.130.148.5",
+    "source_port": 53,
+    "dest_port": 55202,
+    "protocol": "UDP",
+    "description": "Port scan detected: 10 ports scanned from 8.8.8.8"
+  },
+  {
+    "id": 2,
+    "timestamp": "2025-12-28T11:33:36.133237",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "8.8.8.8",
+    "dest_ip": "10.130.148.5",
+    "source_port": 53,
+    "dest_port": 59071,
+    "protocol": "UDP",
+    "description": "Port scan detected: 10 ports scanned from 8.8.8.8"
+  },
+  {
+    "id": 1,
+    "timestamp": "2025-12-28T11:32:59.593517",
+    "type": "Port Scan",
+    "severity": "High",
+    "source_ip": "1.1.1.1",
+    "dest_ip": "10.130.148.5",
+    "source_port": 53,
+    "dest_port": 57666,
+    "protocol": "UDP",
+    "description": "Port scan detected: 10 ports scanned from 1.1.1.1"
+  }
+]
